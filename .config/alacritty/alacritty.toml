@@ -1,0 +1,17 @@
+[env]
+TERM = "xterm-256color"
+
+[window]
+option_as_alt = "Both"
+
+[font]
+normal.family = "FiraCode Nerd Font Mono"
+
+size = 18
+
+[cursor]
+#style.blinking = "Always"
+
+[mouse]
+hide_when_typing = true
+

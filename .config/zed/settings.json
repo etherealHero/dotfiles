@@ -1,0 +1,97 @@
+// Zed settings
+//
+// For information on how to configure Zed, see the Zed
+// documentation: https://zed.dev/docs/configuring-zed
+//
+// To see all of Zed's default settings without changing your
+// custom settings, run `zed: open default settings` from the
+// command palette (cmd-shift-p / ctrl-shift-p)
+{
+  "show_edit_predictions": false,
+  "agent": {
+    "default_profile": "ask"
+  },
+  "features": {
+    "edit_prediction_provider": "zed"
+  },
+  "ui_font_size": 16,
+  "buffer_font_size": 15,
+  "theme": {
+    "mode": "system",
+    "light": "Ayu Light",
+    "dark": "GitHub Dark Default"
+  },
+  "gutter": {
+    "line_numbers": false
+  },
+  "languages": {
+    "Zig": {
+      // Formatting with ZLS matches `zig fmt`.
+      // The Zig FAQ answers some questions about `zig fmt`:
+      // https://github.com/ziglang/zig/wiki/FAQ
+      "show_edit_predictions": false,
+      "format_on_save": "language_server",
+      // Make sure that zls is the primary language server
+      "language_servers": ["zls", "..."],
+      "code_actions_on_format": {
+        // Run code actions that currently supports adding and removing discards.
+        // "source.fixAll": true,
+        // Run code actions that sorts @import declarations.
+        // "source.organizeImports": true,
+      }
+    }
+  },
+  "lsp": {
+    "zls": {
+      "binary": {
+        // omit the following line if `zls` is in your PATH
+        "path": "/Users/etherealhero/Documents/ziglang/zls-aarch64-macos/zls"
+      },
+      // There are two ways to set config options:
+      //   - edit your `zls.json` that applies to any editor that uses ZLS
+      //   - set in-editor config options with the `settings` field below.
+      //
+      // Further information on how to configure ZLS:
+      // https://zigtools.org/zls/configure/
+      "settings": {
+        "zls": {
+          // Whether to enable build-on-save diagnostics
+          //
+          // Further information about build-on save:
+          // https://zigtools.org/zls/guides/build-on-save/
+          "enable_build_on_save": true,
+
+          // omit the following line if `zig` is in your PATH
+          "zig_exe_path": "/Users/etherealhero/Documents/ziglang/zig-aarch64-macos-0.15.1/zig"
+        }
+      }
+    }
+  },
+  "experimental.theme_overrides": {
+    //"background.appearance": "blurred",
+    "background": "#09090bBB",
+    "panel.background": "#00000000",
+    "editor.background": "#00000000",
+    "tab_bar.background": "#00000000",
+    "terminal.background": "#00000000",
+    "toolbar.background": "#00000000",
+    "tab.inactive_background": "#00000000",
+    "tab.active_background": "#3f3f4650",
+    "border": "#00000000",
+    "status_bar.background": "#09090bBB",
+    "title_bar.background": "#09090bBB",
+    "border.variant": "#00000000",
+    "scrollbar.track.background": "#52525b20",
+    "scrollbar.track.border": "#00000000",
+    "scrollbar.thumb.background": "#52525b30",
+    "scrollbar.thumb.border": "#00000000",
+    "elevated_surface.background": "#90",
+    "surface.background": "#90",
+    "editor.active_line_number": "#ffffffcc",
+    "editor.gutter.background": "#00000000",
+    "editor.indent_guide": "#ffffff30",
+    "editor.indent_guide_active": "#ffffff80",
+    "editor.line_number": "#ffffff80",
+    "editor.active_line.background": "#3f3f4640"
+  }
+}
