@@ -5,3 +5,4 @@
 - tmux
 - zed
 
+zsh theme: gallois
