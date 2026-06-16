@@ -1,0 +1,17 @@
+theme = "autumn_night"
+# theme = "peachpuff"
+# theme = "modus_operandi_tinted"
+# theme = "theme github_dark_tritanopia"
+
+[editor]
+cursorline = true
+gutters = ["diff", "line-numbers", "spacer", "diagnostics", "spacer"]
+color-modes = true
+
+[editor.cursor-shape]
+insert = "bar"
+normal = "block"
+select = "underline"
+
+[keys.normal.space]
+z = ":toggle gutters.line-numbers.min-width 48 3"

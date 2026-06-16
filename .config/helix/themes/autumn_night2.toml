@@ -1,0 +1,14 @@
+# https://github.com/helix-editor/helix/blob/1cbad945984e8409d3872b070afbb25fda525a5f/runtime/themes/autumn_night.toml
+inherits = "autumn_night"
+
+# set highlights
+"function" = { fg = "my_yellow1" }
+"variable.parameter" = { fg = "my_brown" }
+"type" = { fg = "my_turquoise1" }
+
+# reset highlights
+"variable.other.member" = { fg = "my_white2" }
+"constant.numeric" = { fg = "my_white2" }
+"constructor" = { fg = "my_white2", modifiers = ["bold"] }
+"ui.linenr" = { fg = "my_gray0" }
+# "ui.linenr.selected" = { fg = "my_gray0" }

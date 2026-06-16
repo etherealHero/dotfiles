@@ -1,0 +1,30 @@
+[language-server.rust-analyzer.config]
+inlayHints.bindingModeHints.enable = false
+inlayHints.closingBraceHints.enable = true
+inlayHints.closingBraceHints.minLines = 10
+
+inlayHints.closureReturnTypeHints.enable = "never"
+inlayHints.discriminantHints.enable = "never"
+inlayHints.lifetimeElisionHints.enable = "never"
+
+inlayHints.typeHints.enable = false
+inlayHints.parameterHints.enable = false
+inlayHints.chainingHints.enable = false
+
+inlayHints.expressionAdjustmentHints.enable = "never"
+inlayHints.reborrowHints.enable = "never"
+
+inlayHints.renderColons = false
+inlayHints.maxLength = 0
+
+[[language]]
+name = "zig"
+scope = "source.zig"
+injection-regex = "zig"
+file-types = ["zig", "zon"]
+roots = ["build.zig"]
+auto-format = true
+comment-tokens = ["//", "///", "//!"]
+language-servers = [{ name = "zls", except-features = ["inlay-hints"] }]
+indent = { tab-width = 4, unit = "    " }
+formatter = { command = "zig", args = ["fmt", "--stdin"] }
