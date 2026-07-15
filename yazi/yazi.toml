@@ -1,0 +1,24 @@
+[mgr]
+show_hidded = true
+ratio = [1, 2, 6]
+
+[opener]
+helix = [
+  { run = 'hx "%1"', block = true, for = "windows" },
+  { run = 'hx "$@"', block = true, for = "linux" }
+]
+
+[open]
+rules = [
+  { mime = "text/*", use = "helix" },
+
+  { mime = "*toml", use = "helix" },
+  { mime = "*json", use = "helix" },
+  { mime = "*javascript", use = "helix" },
+  { mime = "*sql", use = "helix" },
+  { mime = "*md", use = "helix" },
+  { mime = "*markdown", use = "helix" }
+]
+
+[preview]
+wrap = "yes"
